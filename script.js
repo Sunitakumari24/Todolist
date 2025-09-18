@@ -1,0 +1,30 @@
+let myDiv = document.createElement("div");
+document.body.append(myDiv);
+myDiv.classList.add("myClass");
+let heanding = document.createElement("h1");
+heanding.innerText = "Todolist";
+myDiv.append(heanding);
+heanding.style.color = "white";
+heanding.style.textAlign = "center";
+let para = document.createElement("p");
+para.innerText = "Each day I will accomplish one thing on my todo list.";
+myDiv.appendChild(para);
+let heanding4 = document.createElement("h4");
+heanding4.innerText = "Read Book";
+heanding4.style.justifyContent = "flex-start";
+heanding4.setAttribute( "id","myId");
+myDiv.appendChild(heanding4);
+
+let para1 = document.createElement("p");
+para1.innerText = "I don't think that the  human race will survive the next thousand years,unless we apread into space. Thare are too many accidents that can berfall life on a single planet.But I'm an optimist...";
+myDiv.appendChild(para1);
+
+let btn = document.createElement("button");
+btn.innerText = "Start";
+btn.setAttribute("id", "myBtn");
+myDiv.appendChild(btn);
+btn.style.backgroundColor = "yellow";
+let paragraph = document.createElement("p");
+paragraph.innerText = "Don't skip introduction";
+myDiv.appendChild(paragraph);
+paragraph.style.textDecoration = "underline";
